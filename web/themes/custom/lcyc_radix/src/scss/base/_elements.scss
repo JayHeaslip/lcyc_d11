@@ -46,18 +46,10 @@ h2 { font-size: 1.25rem; }
   padding: 30px;
 
   .navbar-brand__logo img {
-      height: auto;
-      max-height: 72px;
+      height: 50px; // Or max-height: 72px with height: auto
       width: auto;
+      display: block; // Eliminates baseline descender whitespace under the img
 
-      aspect-ratio: 100 / 72;
-      object-fit: contain;   
-
-      filter: drop-shadow(1px 1px 0 #fff) drop-shadow(-1px -1px 0 #fff);
-    
-      /* Improves rendering on scaled images */
-      image-rendering: -webkit-optimize-contrast;
-      image-rendering: crisp-edges;
   }
   
   // Mobile (below lg ~992px, but you can use md/sm)
