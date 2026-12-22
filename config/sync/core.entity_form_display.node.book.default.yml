@@ -15,7 +15,7 @@ dependencies:
     - image
     - imce
     - path
-    - text
+    - text_with_summary
     - viewfield
 _core:
   default_config_hash: b_hvlXsOoKPjlyIXXp3Msda_pMWTEC4kFo61--akj0Y

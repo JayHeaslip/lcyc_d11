@@ -101,6 +101,7 @@ module:
   search: 0
   search_help: 0
   search_node: 0
+  search_user: 0
   serialization: 0
   settings_tray: 0
   shortcut: 0
@@ -113,6 +114,7 @@ module:
   taxonomy: 0
   telephone: 0
   text: 0
+  text_with_summary: 0
   theme_switcher: 0
   token: 0
   toolbar: 0

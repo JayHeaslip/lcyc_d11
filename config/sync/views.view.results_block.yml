@@ -7,7 +7,7 @@ dependencies:
     - node.type.book
   module:
     - node
-    - text
+    - text_with_summary
     - user
 id: results_block
 label: 'Results Block'

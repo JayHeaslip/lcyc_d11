@@ -18,7 +18,7 @@ filters:
     status: true
     weight: -44
     settings:
-      allowed_html: '<a href hreflang> <em> <strong> <cite> <code> <ul type> <ol start type> <li> <dl> <dt> <dd> <img src alt height width>'
+      allowed_html: '<a href hreflang> <cite> <code> <dd> <dl> <dt> <em> <img src alt height width> <li> <ol start type> <strong> <ul type>'
       filter_html_help: true
       filter_html_nofollow: false
   filter_htmlcorrector:

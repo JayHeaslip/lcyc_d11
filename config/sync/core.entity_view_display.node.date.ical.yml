@@ -16,7 +16,7 @@ dependencies:
     - field.field.node.date.upload
     - node.type.date
   module:
-    - text
+    - text_with_summary
     - user
 id: node.date.ical
 targetEntityType: node

@@ -7,7 +7,7 @@ dependencies:
     - node.type.book
   module:
     - node
-    - text
+    - text_with_summary
     - user
 id: stewards_hours
 label: 'Stewards Hours'

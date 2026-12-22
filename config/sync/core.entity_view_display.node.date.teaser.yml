@@ -18,7 +18,7 @@ dependencies:
   module:
     - datetime
     - image
-    - text
+    - text_with_summary
     - user
 id: node.date.teaser
 targetEntityType: node

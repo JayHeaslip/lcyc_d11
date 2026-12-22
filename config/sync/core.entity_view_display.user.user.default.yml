@@ -35,4 +35,5 @@ content:
 hidden:
   civicrm_dashboard: true
   civicrm_record: true
+  created: true
   langcode: true
