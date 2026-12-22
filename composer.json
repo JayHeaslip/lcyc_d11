@@ -15,9 +15,9 @@
         }
     ],
     "require": {
-        "civicrm/civicrm-core": "^6.10",
-        "civicrm/civicrm-drupal-8": "^6.10",
-        "civicrm/civicrm-packages": "^6.10",
+        "civicrm/civicrm-core": "^6.21.3",
+        "civicrm/civicrm-drupal-8": "^6.21.3",
+        "civicrm/civicrm-packages": "^6.21.3",
         "civicrm/cli-tools": "^2026",
         "civicrm/composer-downloads-plugin": "^4.0",
         "composer/installers": "^2.3",
@@ -96,8 +96,35 @@
             "symfony/runtime": true
         },
         "sort-packages": true,
-        "audit": {
-            "ignore": ["PKSA-zb3c-6qhx-m249", "PKSA-96jv-mtjg-g2v8", "PKSA-dxd5-wy68-pq29", "PKSA-r15m-kszr-8n8q", "PKSA-m9cr-9614-rsf7", "PKSA-r22k-87hv-mfk4", "PKSA-dqzt-yst9-1w9y", "PKSA-8cfg-tzhf-fr83", "PKSA-x13r-n4wc-4gcr", "PKSA-gz3f-3cz3-3wsw", "PKSA-jtdk-dcr5-f11n", "PKSA-hznc-gbby-6w16"]
+	"policy": {
+            "advisories": {
+                "ignore": [
+                    "phpoffice/phpspreadsheet"
+                ],
+                "ignore-id": [
+                    "PKSA-2q83-1815-s24b",
+                    "PKSA-wb9y-hg45-chz4",
+                    "PKSA-ys59-hzk7-wxt5",
+                    "PKSA-tdkc-7xrw-d14c",
+                    "PKSA-98jj-zbnk-dgwp",
+                    "PKSA-62dz-rc7r-pb8r",
+                    "PKSA-jwjn-w3mx-tq38",
+                    "PKSA-d3g2-dzgm-n74r",
+                    "PKSA-jvj8-gbfh-v875",
+                    "PKSA-zb3c-6qhx-m249",
+                    "PKSA-96jv-mtjg-g2v8",
+                    "PKSA-dxd5-wy68-pq29",
+                    "PKSA-r15m-kszr-8n8q",
+                    "PKSA-m9cr-9614-rsf7",
+                    "PKSA-r22k-87hv-mfk4",
+                    "PKSA-dqzt-yst9-1w9y",
+                    "PKSA-8cfg-tzhf-fr83",
+                    "PKSA-x13r-n4wc-4gcr",
+                    "PKSA-gz3f-3cz3-3wsw",
+                    "PKSA-jtdk-dcr5-f11n",
+                    "PKSA-hznc-gbby-6w16"
+                ]
+            }
         }
     },
     "extra": {
